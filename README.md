@@ -1,28 +1,36 @@
+![Fingertips — Your shortcuts, right on the trackpad](.github/assets/banner.svg)
+
 <div align="center">
 
-# Fingertips
+[![Download for Apple Silicon](.github/assets/download.svg)](https://github.com/ashnab27/Fingertips-Releases/releases/latest)
 
-**Pause a lecture, mute your speakers, or switch windows without leaving the trackpad.**
+[![Latest release](https://img.shields.io/github/v/release/ashnab27/Fingertips-Releases?label=latest&color=216adc)](https://github.com/ashnab27/Fingertips-Releases/releases/latest)
+[![Release asset downloads including update checks](https://img.shields.io/github/downloads/ashnab27/Fingertips-Releases/total?label=asset%20downloads&color=147568)](https://github.com/ashnab27/Fingertips-Releases/releases)
+![macOS 13 or later](https://img.shields.io/badge/macOS-13%2B-444b60)
 
-[Download for Apple Silicon ↓](https://github.com/ashnab27/Fingertips-Releases/releases/latest) · [Report a bug](https://github.com/ashnab27/Fingertips-Releases/issues/new)
+**Choose the Mac arm64 ZIP under Assets.** The source archives contain repository documentation.
 
-macOS 13 or later · Apple Silicon · Menu bar app
+[Quick start](#try-it-in-a-minute) · [Release notes](CHANGELOG.md) · [Privacy](PRIVACY.md) · [Report a bug](https://github.com/ashnab27/Fingertips-Releases/issues/new)
 
 </div>
 
-When you’re taking notes during a lecture, pausing the video can mean finding the right tab, reaching for a media key, then getting back to your notes. Fingertips lets you put **Play / pause** at the top of your trackpad. Double-tap there with one finger to control the active media player while you keep writing.
+## Pause a lecture without leaving your notes
 
-![Fingertips recognizes a top-middle double tap mapped to Play or pause. The left corner opens Mission Control and the right toggles mute.](images/top-taps.jpg)
+When the lecturer moves too fast, finding the video tab can cost you the sentence you were trying to write. Assign **Play / pause** to the top middle of your trackpad. Double-tap with one finger to pause the active player, finish your thought, then tap twice again to resume.
+
+![Two taps in the top middle trigger Play or pause in practice mode](.github/assets/demo.gif)
 
 ## Try it in a minute
 
-1. **Install.** Unzip the Mac download, drag Fingertips into Applications and open it. The 1.6.4 build is ad hoc signed and hasn’t been notarized by Apple. macOS may block it.
+1. **Install.** Unzip the Mac download, drag Fingertips into Applications and open it. The 1.6.5 build is ad hoc signed and hasn’t been notarized by Apple. macOS may block it.
 2. **Choose the gesture.** Open **Top taps**. In the **Top middle** row, choose **Native actions → Play / pause**. The slider changes how wide the target is.
 3. **Practice.** Click **Demo**, then tap twice in the highlighted area. Lift your finger fully between taps. Look for **Matched → Play / pause**.
 4. **Click Save, then Exit.** Start a video and try the gesture again. The hand icon in the menu bar lets you reopen the editor, pause gestures or quit.
 
 > [!IMPORTANT]
 > While the editor is open, gestures run in practice mode. **Test** runs the selected action immediately. **Exit** closes the editor and activates saved gestures. **Quit** stops Fingertips.
+
+![Three customizable targets for one-finger double taps](.github/assets/top-taps.jpg)
 
 ## What would you like to do faster?
 
@@ -35,13 +43,13 @@ When you’re taking notes during a lecture, pausing the video can mean finding 
 | Turn down a loud video | Slide along the right edge | Output volume changes |
 | Skip a track | Swipe right along the bottom | The active player advances if it supports skipping |
 
-These are starting settings. The first screenshot shows a customized top row. The top left and middle start unassigned, and the top right starts with mute.
+These are starting settings. The top-taps screenshot shows a customized top row. The top left and middle start unassigned, and the top right starts with mute.
 
 ## Give each gesture a job
 
 Choose **Double tap**, **Triple tap** or **Hold**, then pick two, three or four fingers. Each combination gets its own action. For example, keep two fingers for switching windows and use a three-finger hold to open your notes app.
 
-![Practice screen with separate two-, three- and four-finger assignments for Mission Control, Downloads and Desktop](images/practice.jpg)
+![Practice screen with separate two-, three- and four-finger assignments for Mission Control, Downloads and Desktop](.github/assets/practice.jpg)
 
 - **Apps and websites** open a chosen application or URL.
 - **Keyboard** records shortcuts and sequences with up to seven keys total and adjustable delays. Choose **Apple Shortcut** to run a named shortcut from the Shortcuts app.
@@ -57,7 +65,7 @@ In **Bottom edge**, resize the highlighted strip and choose a direction. Lift yo
 | Natural | Previous | Next |
 | Inverted | Next | Previous |
 
-![Bottom edge settings showing the highlighted swipe strip, Natural direction and a preview of the Next action](images/swipes.jpg)
+![Bottom edge settings showing the highlighted swipe strip, Natural direction and a preview of the Next action](.github/assets/swipes.jpg)
 
 ## If a gesture doesn’t work
 
@@ -78,16 +86,14 @@ Start playback first. Media actions follow the active macOS player, and some pla
 <details>
 <summary><strong>How do I keep Fingertips running and get updates?</strong></summary>
 
-Enable **Launch at login** in Settings. Under **Settings → Updates**, turn on release notifications, save and allow macOS notifications. Fingertips checks about every 30 minutes while running. **Update Now** opens the download in your browser. Quit the old copy before replacing it in Applications.
+Enable **Launch at login** in Settings. Under **Settings → Updates**, enable **Automatic update checks** and allow macOS notifications. Fingertips checks about every 30 minutes while running. **Update Now** opens the download in your browser. Quit the old copy before replacing it in Applications.
 
-For older installations with a blank feed, paste this address into Updates and save.
-
-```text
-https://github.com/ashnab27/Fingertips-Releases/releases/latest/download/latest.json
-```
+Version 1.6.5 includes the update address. If an older copy has a blank feed, install the latest Mac ZIP once.
 
 </details>
 
 ---
 
-**[Get the latest release](https://github.com/ashnab27/Fingertips-Releases/releases/latest)** · Choose the Mac arm64 ZIP under **Assets**. GitHub’s source archives contain the files from this distribution repository.
+[All releases](https://github.com/ashnab27/Fingertips-Releases/releases) · [Privacy](PRIVACY.md) · [Report a bug](https://github.com/ashnab27/Fingertips-Releases/issues/new)
+
+<sub>Asset downloads include requests for update files. They do not measure installs or active users.</sub>
