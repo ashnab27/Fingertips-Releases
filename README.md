@@ -4,7 +4,7 @@
 
 **Pause a lecture, mute your speakers, or switch windows without leaving the trackpad.**
 
-[**Download for Apple Silicon ↓**](https://github.com/ashnab27/Fingertips-Releases/releases/download/v1.6.4/Fingertips-1.6.4-Mac-arm64.zip) · [All releases](https://github.com/ashnab27/Fingertips-Releases/releases) · [Report a bug](https://github.com/ashnab27/Fingertips-Releases/issues/new)
+[Download for Apple Silicon ↓](https://github.com/ashnab27/Fingertips-Releases/releases/latest) · [Report a bug](https://github.com/ashnab27/Fingertips-Releases/issues/new)
 
 macOS 13 or later · Apple Silicon · Menu bar app
 
